@@ -1,114 +1,107 @@
 <!DOCTYPE html>
 <html lang="es-AR"><head><meta charset="utf-8">
 <title>Víctor Molina Automotores (demo)</title>
-<meta name="claude:search" content="Demo de sitio web para una agencia de autos de San Juan, Argentina. Portada donde los autos reales de la agencia entran manejando, frenan y encienden las luces, catálogo con filtros por tipo, marca y precio, ficha de cada vehículo, formulario para ofrecer un usado y ubicación. Concesionaria, autos usados, landing page.">
-<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,75..125,400..900;1,75..125,400..900&display=swap" rel="stylesheet">
+<meta name="claude:search" content="Demo de sitio web para una agencia de autos de San Juan, Argentina, en negro, rojo y blanco. Las iniciales VM se encienden en neón y un láser revela los autos reales de la agencia. Tiene catálogo con filtros, ficha de cada vehículo, formulario para ofrecer un usado y ubicación. Concesionaria, autos usados, landing page.">
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#050505">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Saira:wght@300..700&display=swap" rel="stylesheet">
 <style>
-:root{--rojo:#b5121b;--vino:#3b060a;--hondo:#220305;--luz:#fff0b8;--tinta:#24090b;--suave:#f6e9e8;--gris:#6d4c4e}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:64px}
-body{margin:0;color-scheme:light;background:#fff;color:var(--tinta);font:400 16px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}h1,h2,.ancho,nav .m{font-style:italic}h1,h2,.ancho{font-stretch:125%;font-weight:850;line-height:1.02;text-wrap:balance}
-h2{font-size:clamp(30px,6vw,52px);letter-spacing:-.02em}
-a{color:inherit}.w{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
-.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border:0;border-radius:4px;font:700 16px/1.2 Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer;background:var(--rojo);color:#fff;text-align:center}
-.b.c{background:#fff;color:var(--rojo)}.b.o{background:none;box-shadow:inset 0 0 0 2px currentColor}
-:focus-visible{outline:3px solid var(--luz);outline-offset:2px;box-shadow:0 0 0 6px var(--tinta)}
-input,select{width:100%;min-height:48px;padding:0 12px;border:1.5px solid #b99a9b;border-radius:4px;background:#fff;color:var(--tinta);font:500 16px Archivo,Arial,sans-serif}
-label{display:block;font-weight:600;font-size:14px}label>*{margin-top:5px}
+:root{--n:#050505;--n2:#101011;--l:#2a2a2d;--r:#e30613;--b:#fff;--g:#b4b4b8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px;background:var(--n)}
+body{margin:0;color-scheme:dark;background:var(--n);color:var(--b);font:400 17px/1.55 Saira,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,.m{font-family:Michroma,Arial,sans-serif;font-weight:400;line-height:1.16;text-wrap:balance}
+h2{font-size:clamp(25px,4.2vw,46px)}a{color:inherit}.w{max-width:1320px;margin:auto;padding-inline:clamp(18px,4.5vw,56px)}
+section{padding-block:clamp(64px,10vw,130px)}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;font:600 16px/1.2 Saira,Arial,sans-serif;text-decoration:none;cursor:pointer;background:var(--r);color:#fff;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:background .2s,color .2s}
+.b:hover{background:#fff;color:#000}.b.o{background:#2b2b2e}.b.o:hover{background:#fff}.bs{display:flex;flex-wrap:wrap;gap:10px}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}.b:focus-visible{outline-offset:-5px}
+input,select{width:100%;min-height:50px;padding:0 14px;border:0;border-bottom:1px solid #77777c;border-radius:0;background:var(--n2);color:#fff;font:500 16px Saira,Arial,sans-serif}input::placeholder{color:#98989d}
+label{display:block;font-size:14px;color:var(--g)}label>*{margin-top:4px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="vm" viewBox="-9 0 158 86"><path d="M0 3 30 77" fill="none" stroke="#e30613" stroke-width="13"/><path d="M24.6 85 60 3 85 57 110 3 144 85" fill="none" stroke="currentColor" stroke-width="13" stroke-miterlimit="8"/></symbol></svg>
 <style>
-.demo{background:var(--luz);color:var(--tinta);font-size:13px;font-weight:600;text-align:center;padding:6px 16px}
-nav{position:sticky;top:0;z-index:5;background:var(--rojo);color:#fff}
-nav .w{display:flex;align-items:center;gap:22px;height:60px}
-nav a{text-decoration:none;font-weight:600;padding:12px 0}nav .m{margin-right:auto;font-stretch:125%;font-weight:850;font-size:18px;white-space:nowrap}
-nav .b{min-height:44px;padding:0 16px}
-@media(max-width:760px){nav .x{display:none}}
-.hero{position:relative;background:#180204;color:#fff;overflow:hidden;isolation:isolate}
-.pared{position:absolute;inset:0 0 27%;z-index:-2;background:radial-gradient(90% 95% at 55% 55%,#d61a25,#a50f18 55%,#6a070d);animation:prende 2.2s both}
-.piso{position:absolute;inset:73% 0 0;z-index:-2;background:linear-gradient(#5b070d,#220305 45%,#180204)}
-@keyframes prende{0%,18%{filter:brightness(.12)}20%{filter:brightness(.8)}24%{filter:brightness(.18)}40%{filter:brightness(.22)}43%{filter:brightness(1.15)}47%{filter:brightness(.5)}62%,100%{filter:none}}
-.hero>.w{position:relative;height:min(860px,calc(100svh - 91px));min-height:640px}
-h1{position:absolute;left:clamp(16px,4vw,40px);top:clamp(20px,4.5vw,54px);font-style:italic;font-weight:900;font-size:min(10.6vw,136px);line-height:.88;letter-spacing:-.04em}
-h1 small{display:block;font-size:.3em;letter-spacing:-.01em;font-weight:800;margin-top:.35em}
-.pista{position:absolute;right:-2%;bottom:9%;width:min(57%,92svh,790px);aspect-ratio:1200/780}
-.auto{position:absolute;inset:0;visibility:hidden;transform-origin:50% 90%}
-.auto img{position:absolute;bottom:0;width:100%;display:block}
-.auto::before{content:"";position:absolute;left:4%;right:0;bottom:-3%;height:27%;background:radial-gradient(closest-side,#000d,#0009 55%,#0000);transform:rotate(-7deg)}
-.auto i{position:absolute;width:62%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,#fff,#fff3cbcc 9%,#ffe9a855 28%,#ffe9a800);mix-blend-mode:screen;opacity:0;pointer-events:none}
-.auto.en{visibility:visible;animation:entra 1.9s cubic-bezier(.13,.72,.22,1) both}
-.primera .auto.en{animation-delay:.75s}
-.auto.en i{animation:luz 2.9s both}.primera .auto.en i{animation-delay:.75s}
-.auto.sale{visibility:visible;animation:sale .8s cubic-bezier(.6,0,.9,.5) both}
-@keyframes entra{0%{transform:translate(82%,-20%) scale(.16);opacity:0}7%{opacity:1}82%{transform:translate(-1.2%,.5%) scale(1.012) rotate(-.7deg)}92%{transform:translate(.2%,0) rotate(.25deg)}100%{transform:none}}
-@keyframes sale{to{transform:translate(-165%,34%) scale(1.75)}}
-@keyframes luz{0%,45%{opacity:1}60%{opacity:.35}66%{opacity:0}72%{opacity:.95}79%{opacity:.1}85%{opacity:.9}100%{opacity:.22}}
-.info{position:absolute;left:clamp(16px,4vw,40px);bottom:44px;width:min(330px,34%)}
-.dato{min-height:138px}.dato b{display:block;font-size:24px;line-height:1.15;font-stretch:112%;font-weight:800}.dato span{display:block;margin:5px 0}.dato strong{font-size:34px;font-stretch:118%;font-weight:850;line-height:1.1}
-.dato>*{animation:lee .5s .9s both}@keyframes lee{from{opacity:0;transform:translateX(26px)}}
-.bs{display:flex;flex-wrap:wrap;gap:10px}
-.pu{position:absolute;right:clamp(16px,4vw,40px);bottom:26px;display:flex;align-items:center}
-.pu button{width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0}
-.pu .p::before{content:"";width:26px;height:5px;border-radius:3px;background:#fff6}.pu .p[aria-current=true]::before{background:#fff}
-.pu svg{width:20px;fill:currentColor}
-@media(max-width:760px){.pared{inset:0 0 40%}.piso{inset:60% 0 0}.hero>.w{min-height:650px}h1{font-size:19vw}
-.pista{right:auto;left:-1%;width:min(102%,56svh);bottom:33.5%}.info{width:auto;right:16px;bottom:18px}.dato{min-height:112px}.dato b{font-size:21px}.dato strong{font-size:29px}.info .b{flex:1;padding:0 10px}.pu{right:4px;bottom:184px}.pu .p{width:30px}.pu .p::before{width:20px}}
-@media(prefers-reduced-motion:reduce){.auto.sale{visibility:hidden}.auto i{opacity:.2}}
+.demo{background:#4d0207;font-size:13px;text-align:center;padding:5px 16px}
+nav{position:sticky;top:0;z-index:9;background:#050505ee;border-bottom:1px solid var(--l)}
+nav .w{display:flex;align-items:center;gap:30px;height:64px}nav a{text-decoration:none;font-weight:500;padding:12px 0}nav a:not(.b):hover{color:#ff5a63}
+nav .lo{margin-right:auto;display:flex;align-items:center;gap:14px}.lo svg{width:58px;height:32px}.lo span{font-size:12px;line-height:1.35}
+nav .b{min-height:44px;padding:0 22px}@media(max-width:800px){nav .x{display:none}}
+.hero{position:relative;height:min(900px,calc(100svh - 95px));min-height:650px;overflow:hidden;isolation:isolate;background:#050505}
+.hero::before{content:"";position:absolute;inset:0;z-index:-3;background:radial-gradient(60% 55% at 62% 46%,#6b0008,#240003 55%,#0000);animation:on 2.6s both}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:26%;z-index:-2;background:linear-gradient(#170103,#050505 70%);border-top:1px solid #e3061377}
+@keyframes on{0%,40%{opacity:0}44%{opacity:.8}48%{opacity:.15}58%{opacity:.3}62%,100%{opacity:1}}
+.neon{position:absolute;z-index:-2;right:4%;top:7%;width:min(60%,104svh);overflow:visible}
+.neon path{fill:none;stroke-miterlimit:8;stroke-dasharray:1;animation:traza 1.25s cubic-bezier(.6,0,.2,1) both}
+.neon .ha{stroke:#e30613;stroke-width:15;filter:blur(7px);animation:on 2.6s both;stroke-dasharray:none}
+.neon .tu{stroke:#ff1624;stroke-width:12;animation-duration:.5s}.neon .bl{stroke:#fff;animation-duration:1s;animation-delay:.4s}
+@keyframes traza{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.tit{position:absolute;left:0;top:clamp(34px,8%,84px);z-index:3}
+h1{font-size:clamp(30px,5.3vw,80px)}h1 span{display:block}.tit p{margin-top:16px;color:#dcdcdf;max-width:29ch;font-size:clamp(16px,1.5vw,19px);line-height:1.45}
+.pista{position:absolute;right:-1%;bottom:12%;width:min(61%,112svh,900px);aspect-ratio:1200/780}
+.au{position:absolute;inset:0;visibility:hidden}.au img{position:absolute;bottom:0;left:0;width:100%;display:block}
+.au .re{bottom:auto;top:97.5%;transform:scaleY(-1);opacity:.2;filter:blur(3px);-webkit-mask:linear-gradient(#0000 62%,#000);mask:linear-gradient(#0000 62%,#000)}
+.au .so{filter:brightness(.09)}.au .lu{filter:brightness(.94) contrast(1.09)}
+.au::before{content:"";position:absolute;left:2%;right:0;bottom:-3%;height:24%;background:radial-gradient(closest-side,#000,#000b 60%,#0000);transform:rotate(-6deg)}
+.au i{position:absolute;width:44%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,#fff,#ffffffb0 8%,#ffd9db40 26%,#0000);mix-blend-mode:screen;opacity:.16;pointer-events:none}
+.au u{position:absolute;top:-22%;bottom:-8%;left:0;width:3px;background:#ff3b46;box-shadow:0 0 14px 4px #e30613,0 0 70px 16px #e3061399;opacity:0}
+.au.en{visibility:visible;animation:av 2.6s cubic-bezier(.1,.7,.2,1) both}
+.au.en .so{animation:ap .7s both}.au.en .lu{animation:cl 1.35s 1s cubic-bezier(.55,0,.25,1) both}.au.en .re{animation:rf .9s 1.8s both}
+.au.en u{animation:la 1.35s 1s cubic-bezier(.55,0,.25,1) both}.au.en i{animation:fa 2.9s .25s both}
+.pri .en,.pri .en *{--e:.9s}.pri .au.en{animation-delay:.9s}.pri .en .so{animation-delay:.9s}.pri .en .lu,.pri .en u{animation-delay:1.9s}.pri .en .re{animation-delay:2.7s}.pri .en i{animation-delay:1.15s}
+.au.sa{visibility:visible;animation:sa .7s cubic-bezier(.6,0,.9,.5) both}
+@keyframes av{from{transform:translate(15%,-3%) scale(.86)}}@keyframes ap{from{opacity:0}}@keyframes rf{from{opacity:0}}
+@keyframes cl{from{clip-path:inset(-5% 0 -5% 100%)}to{clip-path:inset(-5% 0 -5% 0)}}
+@keyframes la{0%{left:100%;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:0;opacity:0}}
+@keyframes fa{0%{opacity:0}6%{opacity:.9}11%{opacity:.1}18%,45%{opacity:1}100%{opacity:.16}}
+@keyframes sa{to{transform:translate(-30%,5%) scale(1.12);opacity:0;filter:brightness(.1)}}
+.in{position:absolute;left:0;bottom:44px;width:min(370px,36%);z-index:3}.da{min-height:150px}.da>*{display:block;animation:le .5s 1.7s both}.da b{font-size:23px;line-height:1.2;font-weight:600}.da span{color:var(--g);margin:4px 0 6px}.da strong{font-family:Michroma,Arial,sans-serif;font-weight:400;font-size:27px;line-height:1.3}
+@keyframes le{from{opacity:0;transform:translateX(18px)}}
+.pu{position:absolute;right:0;bottom:22px;display:flex;align-items:center;z-index:3}.pu button{width:52px;height:44px;border:0;padding:0 5px;background:none;color:#fff;cursor:pointer;display:grid;place-items:center}
+.pu .p::before{content:"";width:100%;height:3px;background:linear-gradient(#fff,#fff) no-repeat 0/0 100%,#56565b}.pu .p[aria-current=true]::before{background-size:100% 100%}.anda .p[aria-current=true]::before{animation:ba 7s linear both}@keyframes ba{from{background-size:0 100%}}
+.pu svg{width:17px;fill:currentColor}.rel{position:relative;height:100%}.rel>.tit,.rel>.in{left:clamp(18px,4.5vw,56px)}.rel>.pu{right:clamp(14px,4vw,50px)}
+@media(max-width:800px){.hero::before{background:radial-gradient(100% 42% at 50% 38%,#7a0009,#260003 60%,#0000)}.hero::after{height:39%}
+.tit{top:22px;right:18px}h1{font-size:min(8.1vw,44px)}h1 span{display:inline}.tit p{font-size:15px;margin-top:6px;max-width:none}
+.neon{right:auto;left:7%;width:86%;top:max(112px,16%)}.pista{right:auto;left:0;width:min(100%,56svh);bottom:33%;margin-inline:auto}.in{width:auto;right:18px;bottom:18px}.da{min-height:128px}.da b{font-size:20px}.da strong{font-size:23px}.in .b{flex:1;padding:0 12px}.rel>.pu{right:8px;bottom:200px}.vi address{font-size:18px}.pu button{width:36px}}
 </style>
 <div class="demo">Propuesta de diseño, todavía no es el sitio oficial</div>
-<nav><div class="w"><a class="m" href="#inicio">Víctor Molina</a><a class="x" href="#autos">Vehículos</a><a class="x" href="#usado">Vendé tu usado</a><a class="x" href="#visita">Dónde estamos</a><a class="b c wa" href="#visita">WhatsApp</a></div></nav>
-<header class="hero" id="inicio"><div class="pared"></div><div class="piso"></div><div class="w"><h1>Víctor Molina<small>Automotores</small></h1>
-<div class="pista primera" id="pista"></div>
-<div class="info"><div class="dato" id="dato"></div><div class="bs"><a class="b c" href="#autos">Ver los vehículos</a><a class="b o" href="#visita">Visitanos</a></div></div>
-<div class="pu" id="pu"></div></div></header>
-<style>
-.cat{padding-block:clamp(48px,8vw,96px)}
-.tip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:26px 0 20px}
-.tip button{border:0;border-radius:4px;background:var(--suave);color:var(--tinta);padding:14px 8px 10px;font:700 15px/1.25 Archivo,Arial,sans-serif;cursor:pointer}
-.tip img{display:block;width:100%;height:74px;object-fit:contain;object-position:bottom;margin:0 auto 8px;transition:transform .3s}.tip button:hover img,.tip [aria-pressed=true] img{transform:translateX(-4px) scale(1.07)}.tip small{display:block;font-weight:500;font-size:13px}
-.tip [aria-pressed=true]{background:var(--rojo);color:#fff}
-.fil{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px}
-@media(max-width:760px){.tip{grid-template-columns:repeat(3,minmax(0,1fr))}.fil{grid-template-columns:1fr 1fr}}
-.n{margin:18px 0 12px;font-weight:600;color:var(--gris)}
-.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:26px 18px}
-.car{border:0;padding:0;background:none;text-align:left;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column}
-.fo{position:relative;aspect-ratio:4/3;width:100%;background:#d9d3d2;border-radius:4px;overflow:hidden}.fo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.fo b{position:absolute;z-index:1;top:10px;left:10px;background:var(--rojo);color:#fff;font-size:13px;padding:3px 9px;border-radius:3px}
-.car:hover .fo img{transform:scale(1.05)}
-.car.es{opacity:0}.car.ya{animation:llega .75s cubic-bezier(.13,.72,.22,1) both;animation-delay:calc(var(--d)*90ms)}.car.ya .fo img{animation:frena .95s cubic-bezier(.13,.72,.22,1) both;animation-delay:calc(var(--d)*90ms)}
-@keyframes llega{from{opacity:0;transform:translateX(46%)}}@keyframes frena{from{transform:translateX(16%) scale(1.35)}}
-@media(prefers-reduced-motion:reduce){.car.es{opacity:1}}
-.car h3{font-size:18px;line-height:1.25;margin-top:12px}.car span{color:var(--gris);font-size:15px}.pr{font-stretch:112%;font-weight:850;font-size:23px;margin-top:4px}
-.va{padding:36px 20px;background:var(--suave);border-radius:4px}.va .b{margin-top:14px}
+<nav><div class="w"><a class="lo" href="#inicio" aria-label="Víctor Molina, inicio"><svg><use href="#vm"/></svg><span class="m">Víctor<br>Molina</span></a><a class="x" href="#autos">Vehículos</a><a class="x" href="#usado">Vendé tu usado</a><a class="x" href="#visita">El salón</a><a class="b wa" href="#visita">WhatsApp</a></div></nav>
+<header class="hero" id="inicio"><svg class="neon" viewBox="-9 0 158 86" aria-hidden="true"><path class="ha" d="M0 3 30 77 60 3 85 57 110 3 144 85"/><path class="tu" pathLength="1" d="M0 3 30 77"/><path class="tu bl" pathLength="1" d="M24.6 85 60 3 85 57 110 3 144 85"/></svg>
+<div class="w rel"><div class="tit"><h1><span>Víctor </span><span>Molina</span></h1><p>Automotores seleccionados en San Juan.</p></div><div class="pista pri" id="pi"></div>
+<div class="in"><div class="da" id="da"></div><div class="bs"><a class="b" href="#autos">Ver vehículos</a><a class="b o" href="#visita">El salón</a></div></div><div class="pu" id="pu"></div></div></header>
+<main><style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}.top p{color:var(--g)}
+.ti{display:flex;gap:28px;overflow-x:auto;margin:30px 0 24px;border-bottom:1px solid var(--l);scrollbar-width:none}.ti button{flex:none;border:0;background:none;color:var(--g);font:500 18px Saira,Arial,sans-serif;padding:12px 0;min-height:48px;cursor:pointer;border-bottom:3px solid #0000}.ti button:hover{color:#fff}.ti [aria-pressed=true]{color:#fff;border-color:var(--r)}
+.fi{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px;margin-bottom:34px}@media(max-width:800px){.fi{grid-template-columns:1fr 1fr}}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:44px 22px}
+.car{border:0;padding:0;background:none;color:inherit;text-align:left;font:inherit;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-start}
+.fo{width:100%;position:relative;aspect-ratio:3/2;overflow:hidden;background:#161617;clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),calc(100% - 13px) 100%,0 100%)}.fo img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.8) contrast(1.12) saturate(.92);transition:filter .4s,transform .7s}
+.fo::after{content:"";position:absolute;inset:auto 0 0;height:3px;background:var(--r);transform:scaleX(0);transform-origin:0;transition:transform .45s}.car:hover .fo::after{transform:none}.car:hover img{filter:none;transform:scale(1.04)}
+.fo b{position:absolute;left:0;top:0;background:var(--r);font-size:14px;font-weight:600;padding:4px 20px 4px 12px;clip-path:polygon(0 0,100% 0,calc(100% - 11px) 100%,0 100%)}
+.car h3{font-size:20px;font-weight:600;line-height:1.25;margin-top:16px}.car .k{color:var(--g)}.pr{font-family:Michroma,Arial,sans-serif;font-size:20px;margin-top:6px}
+.car.es .fo{clip-path:inset(0 0 0 100%)}.car.ya .fo{animation:ab .9s calc(var(--d)*120ms) cubic-bezier(.55,0,.15,1) both}@keyframes ab{from{clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%,100% 100%)}}
+.va{padding:40px 24px;background:var(--n2)}.va .b{margin-top:14px}@media(prefers-reduced-motion:reduce){.car.es .fo{clip-path:none}}
 </style>
-<main><section class="cat" id="autos"><div class="w"><h2>Elegí el tuyo</h2>
-<div class="tip" id="tip"></div>
-<div class="fil"><label>Buscar<input id="q" type="search" placeholder="Modelo o versión"></label><label>Marca<select id="ma"></select></label><label>Precio hasta<select id="px"><option value="">Sin tope</option><option value="17">$ 17 millones</option><option value="30">$ 30 millones</option><option value="40">$ 40 millones</option><option value="50">$ 50 millones</option></select></label><label>Ordenar<select id="or"><option value="a">Más nuevos</option><option value="p">Menor precio</option><option value="P">Mayor precio</option><option value="k">Menos km</option></select></label></div>
-<p class="n" id="n" aria-live="polite"></p><div class="g" id="g"></div></div></section>
+<section id="autos"><div class="w"><div class="top"><h2>Vehículos en el salón</h2><p id="n" aria-live="polite"></p></div><div class="ti" id="ti"></div>
+<div class="fi"><label>Buscar<input id="q" type="search" placeholder="Modelo o versión"></label><label>Marca<select id="ma"></select></label><label>Precio hasta<select id="px"><option value="">Sin tope</option><option value="17">$ 17 millones</option><option value="30">$ 30 millones</option><option value="40">$ 40 millones</option><option value="50">$ 50 millones</option></select></label><label>Ordenar<select id="or"><option value="P">Mayor precio</option><option value="p">Menor precio</option><option value="a">Más nuevos</option><option value="k">Menos km</option></select></label></div>
+<div class="g" id="g"></div></div></section>
 <style>
-.us{background:var(--vino);color:#fff;padding-block:clamp(48px,8vw,96px)}.us .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px)}
-.us dl{margin:28px 0 0}.us dt{font-weight:800;font-size:21px;font-stretch:112%}.us dd{margin:2px 0 18px;color:#f1d0ce}
-form{background:#fff;color:var(--tinta);padding:clamp(18px,3vw,32px);border-radius:4px;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-content:start}
-form h3{font-size:22px;line-height:1.2}form h3,form .f{grid-column:1/-1}
-@media(max-width:800px){.us .w,.vi .w{grid-template-columns:1fr!important}}
+.ce0{background:linear-gradient(112deg,#e30613 0 46%,#98000a 46.1% 72%,#5c0006 72.1%);overflow:hidden;padding-block:clamp(48px,7vw,90px)}.ce0 .w{display:grid;grid-template-columns:1fr 1.35fr;align-items:center;gap:20px}
+.ce0 .cero{font-size:clamp(76px,9.6vw,136px);line-height:1;white-space:nowrap}.ce0 h2{font-size:clamp(22px,2.6vw,34px);margin:8px 0 10px}.ce0 p{font-size:19px;margin-bottom:24px}.ce0 .b{background:#fff;color:#000}.ce0 .b:hover{background:#000;color:#fff}
+.ce0 img{width:112%;height:auto;display:block;filter:drop-shadow(0 26px 18px #0009);transition:transform 1.3s cubic-bezier(.12,.7,.2,1)}.ce0.es img{transform:translateX(75%)}@media(max-width:800px){.ce0 .w{grid-template-columns:1fr}.ce0 img{width:106%}}
+.us .w{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,7vw,110px)}.us dl{margin:34px 0 0}.us dt{font-size:21px;font-weight:600;border-top:1px solid var(--l);padding-top:14px}.us dd{margin:0 0 16px;color:var(--g)}
+form{background:var(--n2);padding:clamp(22px,3.4vw,42px);display:grid;grid-template-columns:1fr 1fr;gap:18px;align-content:start;border-top:3px solid var(--r)}form input,form select{background:#1b1b1d}form h3{font-size:23px;font-weight:600;line-height:1.2}form h3,form .f{grid-column:1/-1}
+.vi{background:var(--n2)}.vi .w{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(32px,6vw,80px);align-items:center}.vi address{font-style:normal;font-size:clamp(17px,1.7vw,20px);line-height:1.5;margin:22px 0}.te{display:block;font-size:clamp(23px,3.2vw,36px);text-decoration:none;margin-bottom:26px}.vi svg{width:100%;display:block}
+@media(max-width:800px){.us .w,.vi .w{grid-template-columns:1fr}}
+footer{padding:60px 0 44px;color:var(--g);font-size:15px}footer svg{width:min(300px,62vw);height:auto;aspect-ratio:158/86;color:#fff;display:block;margin-bottom:26px}
+dialog{border:0;padding:0;width:min(720px,calc(100vw - 20px));max-height:94dvh;background:var(--n2);color:#fff;overflow:auto;border-top:3px solid var(--r)}dialog::backdrop{background:#000d}dialog .fo{clip-path:none;max-height:46dvh;width:100%}dialog .fo img{filter:none}
+.d{padding:22px clamp(18px,4vw,34px) 28px}.d h3{font-size:25px;font-weight:600;line-height:1.2}.d .pr{font-size:27px;margin:8px 0 16px}.d ul{list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}.d li{font-weight:600}.d small{display:block;font-weight:400;font-size:14px;color:var(--g)}
+.x0{position:absolute;right:10px;top:10px;z-index:2;width:46px;height:46px;border:0;background:#000;color:#fff;font-size:25px;cursor:pointer}
 </style>
-<section class="us" id="usado"><div class="w"><div><h2>Tu usado también entra en la conversación</h2><dl><dt>Permuta</dt><dd>Entregás el tuyo como parte de pago.</dd><dt>Compra</dt><dd>Lo vendés directo a la agencia.</dd><dt>Consignación</dt><dd>La agencia lo exhibe y lo vende por vos.</dd><dt>Financiación prendaria</dt><dd>Consultá las condiciones para el vehículo que elegiste.</dd></dl></div>
+<section class="ce0" id="cero"><div class="w"><div><div class="m cero">0 km</div><h2>Ford Territory Híbrida Trend 1.5 AT</h2><p>Modelo 2026. $ 54.000.000</p><a class="b" id="wc" target="_blank" rel="noopener" href="#">Consultar por la Territory</a></div><img src="auto-2698020.webp" alt="Ford Territory Híbrida blanca" width="1197" height="733"></div></section>
+<section class="us" id="usado"><div class="w"><div><h2>Tu usado es parte del trato</h2><dl><dt>Permuta</dt><dd>Entregás el tuyo como parte de pago.</dd><dt>Compra</dt><dd>Lo vendés directo a la agencia.</dd><dt>Consignación</dt><dd>La agencia lo exhibe y lo vende por vos.</dd><dt>Financiación prendaria</dt><dd>Consultá las condiciones para el vehículo que elegiste.</dd></dl></div>
 <form id="fo"><h3>Contanos qué auto tenés</h3><label class="f">Marca y modelo<input id="fm" required placeholder="Ej.: Volkswagen Gol Trend"></label><label>Año<input id="fa" inputmode="numeric" maxlength="4" required></label><label>Kilómetros<input id="fk" inputmode="numeric" required></label><label class="f">Qué querés hacer<select id="fq"><option>Permutarlo</option><option>Venderlo</option><option>Dejarlo en consignación</option></select></label><button class="b f">Preparar mensaje</button><p class="f" id="fr" aria-live="polite"></p></form></div></section>
-<style>
-.vi{padding-block:clamp(48px,8vw,96px)}.vi .w{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(28px,5vw,64px);align-items:center}
-.vi address{font-style:normal;font-size:20px;line-height:1.4;margin:20px 0}.tel{display:block;font-size:clamp(30px,5vw,44px);margin-bottom:22px;text-decoration:none}
-.vi svg{width:100%;display:block;border-radius:4px}
-footer{background:var(--rojo);color:#fff;padding-block:40px}footer .ancho{font-size:clamp(30px,8.2vw,112px);letter-spacing:-.04em;white-space:nowrap}footer p{margin-top:14px}
-dialog{border:0;padding:0;width:min(620px,calc(100vw - 24px));max-height:92dvh;border-radius:6px;color:var(--tinta);overflow:auto}dialog::backdrop{background:#220305cc}
-.d{padding:20px clamp(18px,4vw,30px) 26px}.d h3{font-size:25px;line-height:1.15;font-stretch:112%}.d .pr{font-size:32px;color:var(--rojo);margin:8px 0 14px}
-.d ul{list-style:none;padding:0;margin:0 0 20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}.d li{font-weight:700}.d li small{display:block;font-weight:400;font-size:14px;color:var(--gris)}
-dialog .fo{border-radius:0;max-height:44dvh}.ce{position:absolute;z-index:3;right:10px;top:10px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:var(--tinta);font-size:24px;cursor:pointer}
-</style>
-<section class="vi" id="visita"><div class="w"><div><h2>Vení a verlos en persona</h2><address>Paula Albarracín de Sarmiento 1118 Sur<br>Entre 9 de Julio y General Paz<br>Capital, San Juan</address><a class="tel ancho" href="tel:+542644435961">264 443-5961</a><div class="bs"><a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Paula+Albarracin+de+Sarmiento+1118+Sur+San+Juan+Argentina">Cómo llegar</a><a class="b o wa" style="color:var(--rojo)" href="#">Escribir por WhatsApp</a></div></div>
-<svg viewBox="0 0 600 400" role="img" aria-label="Croquis: la agencia sobre Paula Albarracín de Sarmiento, entre General Paz y 9 de Julio, al este de la Circunvalación"><path fill="#f1d9d7" d="M0 0H600V400H0Z"/><g fill="none" stroke="#fff"><path stroke-width="16" d="M0 120 600 96M0 312 600 288M440 0 500 400"/><path stroke="#6d0a10" stroke-width="34" d="M90-10Q110 200 190 410"/><path stroke="#b5121b" stroke-width="22" d="M235-10 335 410"/></g><g fill="#3b060a" font-family="Archivo,Arial" font-size="17" font-weight="600"><text x="345" y="92">General Paz</text><text x="365" y="326">9 de Julio</text><text fill="#fff" font-size="15" transform="translate(97 80)rotate(80)">Circunvalación</text><text fill="#fff" font-size="13" transform="translate(287 226)rotate(76.6)">P. A. de Sarmiento</text></g><path fill="#220305" d="M287 212C262 178 250 164 250 146a37 37 0 0 1 74 0C324 164 312 178 287 212Z"/><circle cx="287" cy="146" r="14" fill="#fff0b8"/><path fill="#220305" d="M336 160H508V206H336Z"/><text x="350" y="189" fill="#fff" font-family="Archivo,Arial" font-weight="800" font-size="18">Víctor Molina</text></svg></div></section></main>
-<footer><div class="w"><div class="ancho">Víctor Molina</div><p>Automotores. Paula Albarracín de Sarmiento 1118 Sur, San Juan. Teléfono 264 443-5961.</p><p>Vehículos y precios tomados de su tienda en Compraensanjuan.com el 29 de diciembre de 2026. Sujetos a confirmación.</p></div></footer>
+<section class="vi" id="visita"><div class="w"><div><h2>Te esperamos en el salón</h2><address>Paula Albarracín de Sarmiento 1118 Sur<br>Entre 9 de Julio y General Paz<br>Capital, San Juan</address><a class="te m" href="tel:+542644435961">264 443-5961</a><div class="bs"><a class="b" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Paula+Albarracin+de+Sarmiento+1118+Sur+San+Juan+Argentina">Cómo llegar</a><a class="b o wa" href="#">WhatsApp</a></div></div>
+<svg viewBox="0 0 600 400" role="img" aria-label="Croquis: la agencia sobre Paula Albarracín de Sarmiento, entre General Paz y 9 de Julio, al este de la Circunvalación"><path fill="#050505" d="M0 0H600V400H0Z"/><g fill="none" stroke="#2f2f33"><path stroke-width="14" d="M0 120 600 96M0 312 600 288M440 0 500 400"/><path stroke="#48484d" stroke-width="32" d="M90-10Q110 200 190 410"/><path stroke="#e30613" stroke-width="22" d="M235-10 335 410"/></g><g fill="#fff" font-family="Saira,Arial" font-size="17" font-weight="500"><text x="345" y="88">General Paz</text><text x="365" y="328">9 de Julio</text><text font-size="15" transform="translate(97 80)rotate(80)">Circunvalación</text><text font-size="13" transform="translate(287 226)rotate(76.6)">P. A. de Sarmiento</text></g><path fill="#fff" d="M236 108H338V178H300L287 204 274 178H236Z"/><svg x="248" y="120" width="78" height="46" viewBox="-9 0 158 86"><path d="M0 3 30 77" stroke="#e30613" stroke-width="14"/><path d="M24.6 85 60 3 85 57 110 3 144 85" fill="none" stroke="#000" stroke-width="14"/></svg></svg></div></section></main>
+<footer><div class="w"><svg role="img" aria-label="VM"><use href="#vm"/></svg><p>Víctor Molina Automotores. Paula Albarracín de Sarmiento 1118 Sur, San Juan. Teléfono 264 443-5961.</p><p>Vehículos y precios tomados de su tienda en Compraensanjuan.com el 29 de diciembre de 2026. Sujetos a confirmación.</p></div></footer>
 <dialog id="dl" aria-label="Ficha del vehículo"></dialog>
 <script>
 {
@@ -136,42 +129,44 @@ km=v=>v.k===0?'0 km':v.k==null?'Km a consultar':num(v.k)+' km',pr=v=>v.c+' '+num
 wa=m=>`https://wa.me/${WA}?text=${encodeURIComponent(m)}`,
 foto=v=>`<div class="fo"><img alt="${v.ma} ${v.mo} ${v.a}" loading="lazy" width="638" height="479" src="foto-${v.id}.webp">${v.k===0?'<b>0 km</b>':v.u?'<b>Primera mano</b>':''}</div>`;
 document.querySelectorAll('.wa').forEach(a=>{a.href=wa('Hola, vi la página y quiero hacer una consulta.');a.target='_blank';a.rel='noopener'});
+$('wc').href=wa('Hola, me interesa la Ford Territory Híbrida 0 km. ¿Sigue disponible?');
+const io='IntersectionObserver'in self?new IntersectionObserver(es=>{let d=0;es.forEach(e=>{if(e.isIntersecting){e.target.style.setProperty('--d',d++%3);e.target.classList.replace('es','ya');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
+if(io){$('cero').classList.add('es');io.observe($('cero'))}
 let tipo='';
-$('tip').innerHTML=Object.entries(T).map(([k,n])=>`<button type="button" data-t="${k}" aria-pressed="${!k}"><img alt="" src="auto-${{'':2672561,p:2717351,s:2698020,h:2711375,d:2681778,v:2636809}[k]}-m.webp">${n}<small>${V.filter(v=>!k||v.t===k).length}</small></button>`).join('');
+$('ti').innerHTML=Object.entries(T).map(([k,n])=>`<button type="button" data-t="${k}" aria-pressed="${!k}">${n} (${V.filter(v=>!k||v.t===k).length})</button>`).join('');
 $('ma').innerHTML='<option value="">Todas</option>'+[...new Set(V.map(v=>v.ma))].sort().map(m=>`<option>${m}</option>`).join('');
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-const io='IntersectionObserver'in self?new IntersectionObserver(es=>{let d=0;es.forEach(e=>{if(e.isIntersecting){e.target.style.setProperty('--d',d++%4);e.target.classList.replace('es','ya');io.unobserve(e.target)}})},{rootMargin:'0px 0px -6% 0px'}):null;
-const ver=()=>{const q=norm($('q').value).split(/\s+/),m=$('ma').value,x=+$('px').value*1e6,o=$('or').value,
-val=v=>v.c==='$'?v.p:Infinity,kk=v=>v.k??1e9;
-const L=V.filter(v=>(!tipo||v.t===tipo)&&(!m||v.ma===m)&&(!x||val(v)<=x)&&q.every(w=>norm(`${v.ma} ${v.mo} ${v.a}`).includes(w)))
-.sort((a,b)=>o==='p'?(val(a)<val(b)?-1:1):o==='P'?((a.c==='$'?a.p:0)<(b.c==='$'?b.p:0)?1:-1):o==='k'?kk(a)-kk(b):b.a-a.a||kk(a)-kk(b));
+const ver=()=>{const q=norm($('q').value).split(/\s+/),m=$('ma').value,x=+$('px').value*1e6,o=$('or').value,pe=v=>v.c==='$',kk=v=>v.k??1e9;
+// Los avisos en dólares van al final cuando se ordena por precio.
+const L=V.filter(v=>(!tipo||v.t===tipo)&&(!m||v.ma===m)&&(!x||pe(v)&&v.p<=x)&&q.every(w=>norm(`${v.ma} ${v.mo} ${v.a}`).includes(w)))
+.sort((a,b)=>o==='a'?b.a-a.a||kk(a)-kk(b):o==='k'?kk(a)-kk(b):pe(b)-pe(a)||(o==='p'?a.p-b.p:b.p-a.p));
 $('n').textContent=L.length===1?'1 vehículo':L.length+' vehículos';
-$('g').innerHTML=L.map(v=>`<button type="button" class="car" data-id="${v.id}">${foto(v)}<h3>${v.ma} ${v.mo}</h3><span>${v.a}, ${km(v)}</span><div class="pr">${pr(v)}</div></button>`).join('')||'<div class="va">No hay vehículos con esos filtros.<br><button type="button" class="b" id="li">Limpiar filtros</button></div>';
-if(io){io.disconnect();document.querySelectorAll('.car').forEach(c=>{c.classList.add('es');io.observe(c)})}};
-const poner=t=>{tipo=t;$('tip').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));ver()};
-$('tip').onclick=e=>{const b=e.target.closest('button');if(b)poner(b.dataset.t)};
+$('g').innerHTML=L.map(v=>`<button type="button" class="car" data-id="${v.id}">${foto(v)}<h3>${v.ma} ${v.mo}</h3><div class="k">${v.a}, ${km(v)}</div><div class="pr">${pr(v)}</div></button>`).join('')||'<div class="va">No hay vehículos con esos filtros.<br><button type="button" class="b" id="li">Limpiar filtros</button></div>';
+if(io)document.querySelectorAll('.car').forEach(c=>{c.classList.add('es');io.observe(c)})};
+const poner=t=>{tipo=t;$('ti').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));ver()};
+$('ti').onclick=e=>{const b=e.target.closest('button');if(b)poner(b.dataset.t)};
 ['q','ma','px','or'].forEach(i=>$(i).addEventListener('input',ver));
 $('g').onclick=e=>{if(e.target.id==='li'){$('q').value=$('ma').value=$('px').value='';return poner('')}
 const c=e.target.closest('.car');if(!c)return;const v=V.find(v=>v.id==c.dataset.id),n=`${v.ma} ${v.mo} ${v.a}`;
-$('dl').innerHTML=`<button class="ce" aria-label="Cerrar">×</button>${foto(v)}<div class="d"><h3>${v.ma} ${v.mo}</h3><div class="pr">${pr(v)}</div><ul><li><small>Año</small>${v.a}</li><li><small>Kilometraje</small>${km(v)}</li><li><small>Tipo</small>${{p:'Camioneta',s:'SUV',h:'Hatchback',d:'Sedán',v:'Motorhome'}[v.t]}</li><li><small>Dueños</small>${v.k===0?'Sin uso':v.u?'Primera mano':'A consultar'}</li></ul><div class="bs"><a class="b" target="_blank" rel="noopener" href="${wa(`Hola, me interesa el ${n} (${pr(v)}). ¿Sigue disponible?`)}">Consultar por WhatsApp</a><a class="b o" style="color:var(--rojo)" target="_blank" rel="noopener" href="${wa(`Hola, quiero ir a la agencia a ver el ${n}. ¿Cuándo puedo pasar?`)}">Coordinar visita</a></div></div>`;$('dl').showModal()};
-$('dl').onclick=e=>{if(e.target===$('dl')||e.target.closest('.ce'))$('dl').close()};
+$('dl').innerHTML=`<button class="x0" aria-label="Cerrar">×</button>${foto(v)}<div class="d"><h3>${v.ma} ${v.mo}</h3><div class="pr">${pr(v)}</div><ul><li><small>Año</small>${v.a}</li><li><small>Kilometraje</small>${km(v)}</li><li><small>Tipo</small>${{p:'Camioneta',s:'SUV',h:'Hatchback',d:'Sedán',v:'Motorhome'}[v.t]}</li><li><small>Dueños</small>${v.k===0?'Sin uso':v.u?'Primera mano':'A consultar'}</li></ul><div class="bs"><a class="b" target="_blank" rel="noopener" href="${wa(`Hola, me interesa el ${n} (${pr(v)}). ¿Sigue disponible?`)}">Consultar por WhatsApp</a><a class="b o" target="_blank" rel="noopener" href="${wa(`Hola, quiero ir a la agencia a ver el ${n}. ¿Cuándo puedo pasar?`)}">Coordinar visita</a></div></div>`;$('dl').showModal()};
+$('dl').onclick=e=>{if(e.target===$('dl')||e.target.closest('.x0'))$('dl').close()};
 $('fo').onsubmit=e=>{e.preventDefault();const a=document.createElement('a');a.className='b';a.style.width='100%';a.target='_blank';a.rel='noopener';a.textContent='Abrir en WhatsApp';
 a.href=wa(`Hola, tengo un ${$('fm').value} ${$('fa').value} con ${$('fk').value} km. Quiero ${$('fq').value.toLowerCase()}.`);$('fr').replaceChildren(a)};
 ver();
 // Portada: [id del aviso, posición del faro en % del auto]
-const P=[[2717351,54,40],[2672561,36,50],[2698020,55,42],[2696019,46,39],[2711375,47,38]],pi=$('pista'),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let ix=-1,anda=!quieto,reloj,seve=true;
-pi.innerHTML=P.map(([i,x,y])=>`<div class="auto"><img alt="" src="auto-${i}.webp"><i style="left:${x}%;top:${y}%"></i></div>`).join('');
-$('pu').innerHTML=P.map(([i],k)=>{const v=V.find(v=>v.id===i);return`<button type="button" class="p" data-k="${k}" aria-label="Mostrar ${v.ma} ${v.mo}"></button>`}).join('')+'<button type="button" id="pa"></button>';
-const boton=()=>{$('pa').setAttribute('aria-label',anda?'Pausar':'Reanudar');$('pa').innerHTML=anda?'<svg viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>':'<svg viewBox="0 0 20 20"><path d="M5 2l12 8-12 8z"/></svg>'};
-const sigue=()=>{clearTimeout(reloj);if(anda&&seve&&!document.hidden)reloj=setTimeout(()=>muestra((ix+1)%P.length),5200)};
-const muestra=k=>{if(k===ix)return;const A=pi.children;[...A].forEach(a=>a.classList.remove('sale'));if(ix>=0){pi.classList.remove('primera');A[ix].classList.replace('en','sale')}
-ix=k;A[k].classList.add('en');const v=V.find(v=>v.id===P[k][0]);$('dato').innerHTML=`<b>${v.ma} ${v.mo}</b><span>${v.a}, ${km(v)}</span><strong>${pr(v)}</strong>`;
-$('pu').querySelectorAll('.p').forEach((b,j)=>b.setAttribute('aria-current',j===k));sigue()};
-$('pu').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='pa')anda=!anda;else{anda=false;muestra(+b.dataset.k)}boton();sigue()};
+const P=[[2696019,46,39],[2717351,54,40],[2672561,36,50],[2711375,47,38],[2698020,55,42]],pi=$('pi'),pu=$('pu');
+let ix=-1,anda=!matchMedia('(prefers-reduced-motion:reduce)').matches,reloj,seve=true;
+pi.innerHTML=P.map(([i,x,y])=>{const s=`src="auto-${i}.webp" alt=""`;return`<div class="au"><img class="re" ${s}><img class="so" ${s}><img class="lu" ${s}><i style="left:${x}%;top:${y}%"></i><u></u></div>`}).join('');
+pu.innerHTML=P.map(([i],k)=>{const v=V.find(v=>v.id===i);return`<button type="button" class="p" data-k="${k}" aria-label="Mostrar ${v.ma} ${v.mo}"></button>`}).join('')+'<button type="button" id="pa"></button>';
+const boton=()=>{pu.classList.toggle('anda',anda);$('pa').setAttribute('aria-label',anda?'Pausar':'Reanudar');$('pa').innerHTML=anda?'<svg viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>':'<svg viewBox="0 0 20 20"><path d="M5 2l12 8-12 8z"/></svg>'};
+const sigue=()=>{clearTimeout(reloj);if(anda&&seve&&!document.hidden)reloj=setTimeout(()=>muestra((ix+1)%P.length),7000)};
+const muestra=k=>{if(k===ix)return;const A=pi.children;[...A].forEach(a=>a.classList.remove('sa'));if(ix>=0){pi.classList.remove('pri');A[ix].classList.replace('en','sa')}
+ix=k;A[k].classList.add('en');const v=V.find(v=>v.id===P[k][0]);$('da').innerHTML=`<b>${v.ma} ${v.mo}</b><span>${v.a}, ${km(v)}</span><strong>${pr(v)}</strong>`;
+pu.querySelectorAll('.p').forEach((b,j)=>b.setAttribute('aria-current',j===k));sigue()};
+pu.onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.id==='pa')anda=!anda;else{anda=false;muestra(+b.dataset.k)}boton();sigue()};
 document.addEventListener('visibilitychange',sigue);
-if(io){const vh=new IntersectionObserver(e=>{seve=e[0].isIntersecting;sigue()});vh.observe(pi)}
-boton();const im=pi.querySelector('img');(im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>muestra(0));
+if(io)new IntersectionObserver(e=>{seve=e[0].isIntersecting;sigue()}).observe(pi);
+boton();const im=pi.querySelector('.lu');(im.decode?im.decode():Promise.resolve()).catch(()=>{}).then(()=>muestra(0));
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i);if(e&&was[i]===a&&v(e)!==b){e.value=b;for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}})})</script>
